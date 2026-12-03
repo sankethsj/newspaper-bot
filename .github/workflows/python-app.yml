@@ -6,7 +6,7 @@ name: E-paper bot
 on:
   #workflow_dispatch
   schedule:
-    - cron:  "00 21 * * *"
+    - cron:  "00 20 * * *"
     # runs at 21:00 UTC -> 2.30 AM IST
     # adjusted for runner delay of 2-2.5 hours
   
